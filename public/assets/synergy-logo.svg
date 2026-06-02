@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="238" height="42" viewBox="0 0 238 42" role="img" aria-labelledby="title">
+  <title id="title">SYNERGY 3D</title>
+  <defs>
+    <linearGradient id="mark" x1="4" y1="4" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5B9AFF"/>
+      <stop offset="1" stop-color="#1E56D9"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="40" height="40" rx="10" fill="#07101F" stroke="rgba(255,255,255,.18)" />
+  <path d="M12 13.5h15.2c3.9 0 6.8 2.4 6.8 6 0 2.3-1.3 4-3.4 4.9 2.8.8 4.4 2.7 4.4 5.6 0 4.2-3.3 6.5-8 6.5H12v-5.3h14.2c1.9 0 3-.8 3-2.3s-1.1-2.4-3.1-2.4h-8.2v-5h7.8c1.7 0 2.7-.8 2.7-2.2 0-1.3-1-2.1-2.8-2.1H12v-3.7Z" fill="url(#mark)"/>
+  <path d="M52 14.5h17.7v4.1H57v4.7h11.3v4H57v5h13v4.2H52v-22Zm23.3 0h4.9l10.1 13.4V14.5h4.8v22h-4.4L80.1 22.7v13.8h-4.8v-22Zm26.1 0h17.7v4.1h-12.7v4.7h11.3v4h-11.3v5h13v4.2h-18v-22Zm23.3 0h10.1c3.1 0 5.5.8 7 2.3 1.3 1.3 2 3 2 5.2 0 3.5-1.9 5.7-4.8 6.8l5.5 7.7h-5.7l-4.8-6.9h-4.4v6.9h-4.9v-22Zm9.8 11c2.4 0 3.8-1.2 3.8-3.2 0-2.1-1.5-3.2-3.9-3.2h-4.8v6.4h4.9Zm14.8.1c0-6.3 5-11.5 12-11.5 4.1 0 6.6 1.1 9 3l-3.1 3.6c-1.8-1.4-3.4-2.2-6.1-2.2-3.7 0-6.7 3.2-6.7 7.1 0 4.2 2.9 7.3 7.1 7.3 1.9 0 3.5-.5 4.8-1.3v-3.1h-5.1v-4h9.9v9.2c-2.3 1.9-5.4 3.4-9.5 3.4-7.2 0-12.3-4.8-12.3-11.5Zm29.9 2.2-8.9-13.3h5.7l5.7 8.8 5.8-8.8h5.5l-8.9 13.2v8.8h-4.9v-8.7Zm23.8-13.3h8.8c7.2 0 12.2 4.7 12.2 10.9 0 6.2-5 11.1-12.2 11.1H203v-22Zm8.8 17.8c4.2 0 7-2.7 7-6.8 0-4-2.8-6.8-7-6.8h-3.9v13.6h3.9Z" fill="#FFFFFF"/>
+  <text x="202" y="18" fill="#5B9AFF" font-family="Arial, sans-serif" font-size="9" font-weight="700" letter-spacing=".12em">DIGITAL</text>
+</svg>
